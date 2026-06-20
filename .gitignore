@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / tooling
+.vscode/
+.idea/
+.claude/
+
+# Node (if tooling is added later)
+node_modules/
+npm-debug.log*
+
+# Env
+.env
+.env.local
+
+# Unused asset (profile picture was removed from the site)
+photo/
+
+# Internal planning docs — keep local, not for the public repo
+PROFILE-README.md
+FREELANCE-PROJECTS.md

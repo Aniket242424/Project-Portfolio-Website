@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aniket Mahangade — QA Automation Engineer</title>
+  <meta name="description" content="Aniket Mahangade — Senior QA Automation Engineer with 7+ years of experience in Selenium, Playwright, API testing, and CI/CD. Available for freelance and contract work." />
+  <meta name="author" content="Aniket Mahangade" />
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:title" content="Aniket Mahangade — QA Automation Engineer" />
+  <meta property="og:description" content="7+ years in test automation. Selenium · Playwright · API testing · CI/CD. Available for freelance work." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%2300d1b2'/><stop offset='1' stop-color='%236d5cf6'/></linearGradient></defs><rect x='1.5' y='1.5' width='37' height='37' rx='11' fill='url(%23g)'/><path d='M12 29L20 10L28 29' fill='none' stroke='%2306121a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/><path d='M15 22L18.5 25.5L25 18' fill='none' stroke='%2306121a' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+</head>
+<body>
+  <!-- ===== Animated gradient background ===== -->
+  <div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo" aria-label="Aniket — home">
+        <svg class="nav__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs>
+            <linearGradient id="amLogo" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#00d1b2"/>
+              <stop offset="0.55" stop-color="#22d3ee"/>
+              <stop offset="1" stop-color="#6d5cf6"/>
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="url(#amLogo)"/>
+          <path d="M12 29 L20 10 L28 29" fill="none" stroke="#06121a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M15 22 L18.5 25.5 L25 18" fill="none" stroke="#06121a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="nav__word">Aniket<span>.</span></span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Hi, my name is</p>
+        <h1 class="hero__name">Aniket Mahangade.</h1>
+        <h2 class="hero__title">I build &amp; break software for a living.</h2>
+        <p class="hero__desc">
+          Senior <strong>QA Automation Engineer</strong> with <strong>7+ years</strong> of experience
+          designing <strong>end-to-end test automation frameworks</strong>. I help teams ship faster
+          with confidence using Selenium, Playwright, Appium, API testing, and CI/CD.
+        </p>
+        <div class="hero__badges">
+          <span class="badge">Selenium</span>
+          <span class="badge">Playwright</span>
+          <span class="badge">API Testing</span>
+          <span class="badge">Appium</span>
+          <span class="badge">CI/CD</span>
+          <span class="badge">BDD</span>
+          <span class="badge">C# · Java</span>
+        </div>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--ghost">Hire Me</a>
+        </div>
+        <div class="hero__available">
+          <span class="dot"></span> Available for freelance &amp; contract work
+        </div>
+        <p class="hero__trust">Previously @ <strong>Amazon</strong> · <strong>Xplor Technologies</strong></p>
+      </div>
+      <div class="hero__card" aria-hidden="true">
+        <div class="terminal">
+          <div class="terminal__bar">
+            <span></span><span></span><span></span>
+            <p>aniket — test-suite</p>
+          </div>
+          <pre class="terminal__body"><code><span class="c-dim">$</span> <span class="c-key">npx</span> playwright test
+<span class="c-ok">  ✓</span>  login.spec.ts          (1.2s)
+<span class="c-ok">  ✓</span>  checkout.spec.ts       (2.8s)
+<span class="c-ok">  ✓</span>  api/booking.spec.ts    (0.9s)
+<span class="c-ok">  ✓</span>  visual/home.spec.ts    (1.1s)
+
+<span class="c-ok">  42 passed</span> <span class="c-dim">(38.4s)</span>
+<span class="c-dim">$</span> <span class="c-cursor">▋</span></code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section__title">About Me</h2>
+      <div class="about">
+        <div class="about__text">
+          <p>
+            I'm an accomplished QA Automation Engineer who has spent the last seven years making sure
+            software actually works before it reaches users. I've worked across product teams at
+            <strong>Amazon</strong> and <strong>Xplor Technologies</strong>, building automation that
+            covers everything from UI flows to API integrations.
+          </p>
+          <p>
+            My sweet spot is designing <strong>end-to-end automation frameworks</strong> from scratch —
+            the kind that are reusable, data-driven, and plugged into CI so the whole team gets fast,
+            reliable feedback on every commit. I'm equally comfortable in C# and Java, and I know my way
+            around the dev side too (ReactJS / NodeJS), which means I integrate smoothly with engineering teams.
+          </p>
+          <p>Technologies I work with day to day:</p>
+          <ul class="about__tech">
+            <li>Selenium WebDriver</li>
+            <li>Playwright</li>
+            <li>Appium</li>
+            <li>RestSharp / REST Assured</li>
+            <li>SpecFlow (BDD)</li>
+            <li>NUnit / TestNG</li>
+            <li>GitHub Actions / CI</li>
+            <li>AWS (Lambda, S3, DynamoDB)</li>
+          </ul>
+        </div>
+        <aside class="about__stats">
+          <div class="stat"><span class="stat__num">7+</span><span class="stat__label">Years experience</span></div>
+          <div class="stat"><span class="stat__num">4</span><span class="stat__label">Enterprise teams</span></div>
+          <div class="stat"><span class="stat__num">9+</span><span class="stat__label">Tools &amp; frameworks</span></div>
+          <div class="stat"><span class="stat__num">∞</span><span class="stat__label">Bugs caught</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Services ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section__title">What I Can Offer</h2>
+      <p class="section__lead">Freelance &amp; contract services — QA automation, full-stack &amp; AI app development, and rescuing AI-generated codebases.</p>
+      <div class="services">
+
+        <article class="service-card">
+          <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h12"/></svg>
+          <h3>Test Automation Frameworks</h3>
+          <p>Custom Selenium, Playwright or Appium frameworks built from scratch — Page Object Model, data-driven, and ready for your team to own.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4H6a2 2 0 0 0-2 2v3a2 2 0 0 1-2 2 2 2 0 0 1 2 2v3a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v3a2 2 0 0 0 2 2 2 2 0 0 0-2 2v3a2 2 0 0 1-2 2h-2"/></svg>
+          <h3>API Test Automation</h3>
+          <p>End-to-end REST API testing with RestSharp, Postman or REST Assured — CRUD coverage, schema validation, auth flows and negative cases.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+          <h3>Mobile App Automation Testing</h3>
+          <p>Appium automation for Android &amp; iOS across real devices and BrowserStack — gestures, native &amp; hybrid apps, all wired into CI.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6m0 6v6M3 12h6m6 0h6"/><circle cx="12" cy="12" r="3"/></svg>
+          <h3>CI/CD &amp; Test Reporting</h3>
+          <p>Plug testing into your pipeline — GitHub Actions, parallel/sharded runs, scheduled jobs and dashboard-style Allure / Extent reports.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
+          <h3>Web UI &amp; E2E Testing</h3>
+          <p>Cross-browser functional and regression automation that catches bugs before your users do — stable, maintainable, fast feedback.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          <h3>Test Strategy &amp; Maintenance</h3>
+          <p>Test plans &amp; strategy, stabilizing flaky suites, and rescuing existing automation — a senior eye on your whole quality process.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <h3>Web &amp; Mobile App Development</h3>
+          <p>Full-stack web apps (React &amp; Node) and cross-platform mobile apps — designed, built, tested and shipped end to end.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6z"/><path d="M5 15l.8 2.2L8 18l-2.2.8L5 21l-.8-2.2L2 18l2.2-.8z"/></svg>
+          <h3>Agentic AI Apps</h3>
+          <p>LLM-powered tools and autonomous agents — chatbots, AI workflows and assistants wired into real APIs, data and your product.</p>
+        </article>
+
+        <article class="service-card">
+          <svg class="service-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.6 5.6L3 18l3 3 6.1-6.1a4 4 0 0 0 5.6-5.6l-2.9 2.9-2.6-2.6 2.9-2.9z"/></svg>
+          <h3>Fixing Vibe-Coded Apps</h3>
+          <p>Inherited a buggy AI-generated app? I debug, refactor and stabilize "vibe-coded" projects — adding structure, tests and reliability.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <h2 class="section__title">Technical Skills</h2>
+      <p class="section__lead">The tools and tech I reach for every day.</p>
+      <div class="skills">
+        <div class="skill-card">
+          <h3>Automation Tools</h3>
+          <ul><li>Selenium WebDriver</li><li>Playwright</li><li>Appium</li><li>RestSharp</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3>Languages</h3>
+          <ul><li>C#</li><li>Java</li><li>JavaScript (React, Node)</li><li>Python (Pandas, NumPy)</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3>Frameworks</h3>
+          <ul><li>SpecFlow (BDD)</li><li>NUnit</li><li>TestNG</li><li>Page Object Model</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3>CI/CD &amp; Cloud</h3>
+          <ul><li>GitHub Actions</li><li>AWS (Lambda, S3, DynamoDB)</li><li>Allure / ExtentReports</li><li>Git / GitHub</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3>Defect Tracking</h3>
+          <ul><li>JIRA</li><li>Version-1</li><li>SIM Tool</li></ul>
+        </div>
+        <div class="skill-card">
+          <h3>Methodologies</h3>
+          <ul><li>Agile (Scrum)</li><li>Waterfall</li><li>Test Planning &amp; Strategy</li><li>Peer Code Reviews</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Experience ===== -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section__title">Where I've Worked</h2>
+      <p class="section__lead">Seven years across product teams — including Amazon and Xplor Technologies.</p>
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <div class="tl-head">
+              <h3>Senior QA Automation Engineer</h3>
+              <span class="tl-co">Xplor Technologies, Pune</span>
+            </div>
+            <span class="tl-date">Dec 2023 — Present</span>
+            <ul>
+              <li>Developed and maintained Selenium WebDriver scripts for regression and functional testing.</li>
+              <li>Conducted weekly regression cycles to ensure application stability.</li>
+              <li>Automated user stories in-sprint to guarantee timely test coverage.</li>
+              <li>Collaborated with dev teams on test case reviews to raise overall software quality.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <div class="tl-head">
+              <h3>QA Engineer — QAE-1 (Level 4)</h3>
+              <span class="tl-co">Amazon India Pvt Ltd, Pune</span>
+            </div>
+            <span class="tl-date">Apr 2022 — Dec 2023</span>
+            <ul>
+              <li>Automated integration tests for Amazon Gift Card services — create, claim &amp; redeem workflows.</li>
+              <li>Led peer-to-peer code reviews and mentored junior testers on automation best practices.</li>
+              <li>Authored test plans, strategies, and cases to validate core business functionality.</li>
+              <li>Reported and tracked defects via JIRA; maintained DSR/WSR status reports.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <div class="tl-head">
+              <h3>Automation Developer</h3>
+              <span class="tl-co">Wolters Kluwer Pvt Ltd, Pune</span>
+            </div>
+            <span class="tl-date">2021 — 2022</span>
+            <ul>
+              <li>Led automation efforts across auditing applications.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-body">
+            <div class="tl-head">
+              <h3>Automation Tester</h3>
+              <span class="tl-co">Atos-Syntel Pvt Ltd, Pune</span>
+            </div>
+            <span class="tl-date">2018 — 2021</span>
+            <ul>
+              <li>Worked on HRWS and ICM projects using Selenium, C#, and SpecFlow.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <h2 class="section__title">Featured Projects</h2>
+      <p class="section__lead">
+        A few things I've built — hand-coded tools from before the AI era, an automation framework, and a trading bot.
+        <span class="section__hint">↔ explore</span>
+      </p>
+    </div>
+
+    <div class="marquee" id="projectsMarquee" aria-label="Featured projects (auto-scrolling)">
+      <div class="marquee__track">
+
+        <article class="project">
+          <div class="project__cover project__cover--7">
+            <div class="mock mock--diff" aria-hidden="true">
+              <div class="mock__bar"><i></i><i></i><i></i><span>visual diff</span></div>
+              <div class="mock__diff"><span class="a"></span><span class="b"></span><span class="line"></span></div>
+              <div class="mock__row"><span class="ok">●</span> 2.4% changed</div>
+            </div>
+          </div>
+          <h3 class="project__title">Visual Screenshot Comparison <span class="project__era">Pre-AI · 2021</span></h3>
+          <p class="project__desc">A hand-built visual-diff tool — written in 2021, before AI coding assistants — that captures full-page screenshots of two pages and reports the pixel distortion between them.</p>
+          <ul class="project__tags"><li>Java</li><li>Selenium</li><li>Visual Diff</li></ul>
+          <div class="project__links">
+            <a href="https://github.com/Aniket242424/ScreenshotComparison" target="_blank" rel="noopener">GitHub ↗</a>
+            <a href="https://drive.google.com/file/d/1mxOGutaWYa_WGijfAZPHqgMS08bwUZBy/view?usp=sharing" target="_blank" rel="noopener">▶ Video</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__cover project__cover--9">
+            <div class="mock mock--weather" aria-hidden="true">
+              <div class="mock__bar"><i></i><i></i><i></i><span>weather · node</span></div>
+              <div class="mock__weather"><span class="temp">18°</span><span class="ico">☀</span></div>
+              <div class="mock__row"><span class="mut">London · clear sky</span></div>
+            </div>
+          </div>
+          <h3 class="project__title">Weather App <span class="project__era">Pre-AI · 2020</span></h3>
+          <p class="project__desc">A Node.js app — type any location, get its live weather. One of my early hand-coded projects from 2020, long before AI assistants. Deployed live.</p>
+          <ul class="project__tags"><li>Node.js</li><li>JavaScript</li><li>REST API</li></ul>
+          <div class="project__links">
+            <a href="https://weather-app-sand-pi-48.vercel.app/" target="_blank" rel="noopener">Live ↗</a>
+            <a href="https://github.com/Aniket242424/Weather-App" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project__cover project__cover--10">
+            <div class="mock mock--chart" aria-hidden="true">
+              <div class="mock__bar"><i></i><i></i><i></i><span>algo · NIFTY</span></div>
+              <div class="mock__chart">
+                <i style="height:40%"></i><i class="dn" style="height:55%"></i><i style="height:35%"></i><i style="height:72%"></i><i class="dn" style="height:50%"></i><i style="height:85%"></i><i style="height:62%"></i><i style="height:96%"></i>
+              </div>
+            </div>
+          </div>
+          <h3 class="project__title">Algo Trading Bot</h3>
+          <p class="project__desc">An automated trading bot that runs strategies on live market data — with backtesting, signal generation and risk management. Live demo below.</p>
+          <ul class="project__tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Strategy</li></ul>
+          <div class="project__links"><a href="http://43.204.64.180:8001/?variant=aniket" target="_blank" rel="noopener">Live Demo ↗</a></div>
+        </article>
+
+        <article class="project">
+          <div class="project__cover project__cover--5">
+            <div class="mock" aria-hidden="true">
+              <div class="mock__bar"><i></i><i></i><i></i><span>testng · selenium</span></div>
+              <div class="mock__row"><span class="ok">✓</span> smoke suite</div>
+              <div class="mock__row"><span class="ok">✓</span> regression</div>
+              <div class="mock__row"><span class="mut">chrome · firefox · edge</span></div>
+            </div>
+          </div>
+          <h3 class="project__title">E-Commerce Selenium Framework</h3>
+          <p class="project__desc">Hybrid Selenium + TestNG framework in Java — cross-browser, data-driven (Apache POI), Extent Reports and Log4j logging.</p>
+          <ul class="project__tags"><li>Java</li><li>Selenium</li><li>TestNG</li><li>POI</li></ul>
+          <div class="project__links"><a href="https://github.com/Aniket242424/EcomFramework" target="_blank" rel="noopener">GitHub ↗</a></div>
+        </article>
+
+      </div>
+    </div>
+
+    <div class="container">
+      <p class="projects__note">
+        Every project above is real, working code — explore it all on my
+        <a href="https://github.com/Aniket242424" target="_blank" rel="noopener">GitHub profile →</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section class="section contact" id="contact">
+    <div class="container contact__inner">
+      <h2 class="contact__title">Let's work together</h2>
+      <p class="contact__desc">
+        I'm currently available for <strong>freelance and contract QA automation</strong> projects.
+        Tell me what you need below — I'll get back to you by email.
+      </p>
+
+      <form class="contact-form" action="https://formsubmit.co/Aniketaniket2424@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New project enquiry — portfolio" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <div class="form-row">
+          <input type="text" name="Name" placeholder="Your name" required />
+          <input type="email" name="Email" placeholder="Your email" required />
+        </div>
+        <input type="text" name="Service" placeholder="What do you need? (e.g. Playwright framework, API testing)" />
+        <textarea name="Requirements" rows="4" placeholder="Describe your project or requirements…" required></textarea>
+        <button type="submit" class="btn btn--primary btn--lg">Send Requirements</button>
+      </form>
+
+      <p class="contact__divider">— or reach me directly —</p>
+      <div class="contact__cta">
+        <a href="mailto:Aniketaniket2424@gmail.com" class="btn btn--primary btn--lg">Get In Touch</a>
+        <a href="https://wa.me/917058309714?text=Hi%20Aniket%2C%20I%20saw%20your%20portfolio" class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.42 5.82c0 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <div class="contact__socials">
+        <a href="mailto:Aniketaniket2424@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 4H2a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h20a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1zm-1.4 2L12 11.6 3.4 6h17.2zM3 18V7.5l9 5.9 9-5.9V18H3z"/></svg>
+        </a>
+        <a href="https://github.com/Aniket242424" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 4.7 18 5 18 5c.6 1.6.2 2.9.1 3.2.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/aniket-m-193b21130/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.8 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="https://wa.me/917058309714" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2zm0 18.15a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24a8.18 8.18 0 0 1 8.24 8.24c0 4.54-3.7 8.24-8.23 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Designed &amp; built by Aniket Mahangade · <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button (always visible while scrolling) -->
+  <a class="wa-fab" href="https://wa.me/917058309714?text=Hi%20Aniket%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.36c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.42 5.82c0 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.23.25-.86.84-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.16 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
